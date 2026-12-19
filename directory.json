@@ -1,6 +1,6 @@
 {
   "/dev/hack": "https://devhack.net/spaceapi.json",
-  "/dev/tal": "https://www.devtal.de/api/",
+  "/dev/tal": "https://api.devtal.de/",
   "/usr/space": "https://www.usrspace.at/spaceapi.json",
   "57North Hacklab": "https://hub.57north.org.uk/spaceapi",
   "<name>space Gera": "https://api.buergernetz-gera-greiz.de/spaceapi",
